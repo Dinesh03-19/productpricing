@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prism — Premium Pricing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="orb orb-a"></div><div class="orb orb-b"></div>
+<header class="nav"><a class="logo" href="#"><span>✦</span> prism.</a><nav><a href="#plans">Plans</a><a href="#compare">Compare</a><a href="#faq">FAQ</a></nav><button class="nav-btn" data-open="checkout">Get started ↗</button><button class="menu" aria-label="Toggle navigation">☰</button></header>
+<main>
+<section class="hero">
+<div class="tag"><i></i> PRICING THAT MAKES SENSE</div><h1>More power.<br><em>Less friction.</em></h1><p>Find the right tools for your team, with flexible plans that scale as you do.</p>
+<div class="billing"><span id="monthlyLabel" class="chosen">Monthly</span><button id="billingToggle" role="switch" aria-checked="false" aria-label="Switch annual billing"><b></b></button><span id="yearlyLabel">Yearly</span><span class="discount">SAVE 20%</span></div>
+<div class="cards" id="plans">
+<article class="card">
+<div class="plan-symbol free">◇</div><h2>Starter</h2><p class="desc">For curious creators and small projects.</p><div class="price"><sup>$</sup><strong data-month="0" data-year="0">0</strong><small>/ month</small></div><p class="bill-note">Free forever</p><button class="choose outline" data-plan="Starter">Start for free</button>
+<div class="label">CORE FEATURES</div><ul><li>✓ 3 active projects</li><li>✓ Basic analytics</li><li>✓ 1 workspace seat</li><li>✓ Community support</li><li class="dim">– Advanced reports</li><li class="dim">– Priority support</li></ul>
+</article>
+<article class="card featured"><div class="ribbon">POPULAR</div><div class="plan-symbol pro">✧</div><h2>Pro</h2><p class="desc">For growing teams and ambitious work.</p><div class="price"><sup>$</sup><strong data-month="24" data-year="19">24</strong><small>/ month</small></div><p class="bill-note">Billed monthly</p><button class="choose primary" data-plan="Pro">Start 14-day trial</button>
+<div class="label">EVERYTHING IN STARTER, PLUS</div><ul><li>✓ Unlimited projects</li><li>✓ Advanced analytics</li><li>✓ 10 workspace seats</li><li>✓ Priority email support</li><li>✓ Advanced reports</li><li>✓ Integrations & automations</li></ul>
+</article>
+<article class="card"><div class="ribbon value">BEST VALUE</div><div class="plan-symbol business">⬡</div><h2>Business</h2><p class="desc">For organizations operating at scale.</p><div class="price"><sup>$</sup><strong data-month="59" data-year="47">59</strong><small>/ month</small></div><p class="bill-note">Billed monthly</p><button class="choose outline" data-plan="Business">Contact sales</button>
+<div class="label">EVERYTHING IN PRO, PLUS</div><ul><li>✓ Unlimited seats</li><li>✓ Dedicated workspace</li><li>✓ SSO & advanced security</li><li>✓ 24/7 priority support</li><li>✓ Custom onboarding</li><li>✓ Usage & team controls</li></ul>
+</article>
+</div><p class="footnote">No hidden fees. Cancel anytime. <span>✦</span></p>
+</section>
+<section class="compare-section" id="compare"><div class="section-head"><div><div class="tag">SIDE BY SIDE</div><h2>Compare plans</h2></div><p>See what is included at each level.</p></div><div class="table-wrap"><table><thead><tr><th>Features</th><th>Starter</th><th>Pro</th><th>Business</th></tr></thead><tbody>
+<tr><td>Projects</td><td>3</td><td>Unlimited</td><td>Unlimited</td></tr><tr><td>Workspace seats</td><td>1</td><td>10</td><td>Unlimited</td></tr><tr><td>Analytics</td><td>Basic</td><td>Advanced</td><td>Advanced + team</td></tr><tr><td>Reports</td><td>—</td><td>Advanced</td><td>Custom</td></tr><tr><td>Integrations</td><td>—</td><td>Included</td><td>Included</td></tr><tr><td>Security</td><td>Standard</td><td>Standard</td><td>SSO + controls</td></tr><tr><td>Support</td><td>Community</td><td>Priority email</td><td>24/7 priority</td></tr><tr><td>Onboarding</td><td>Self-service</td><td>Self-service</td><td>Custom</td></tr></tbody></table></div></section>
+<section class="faq" id="faq"><div class="faq-intro"><div class="tag">FAQ</div><h2>Questions?<br><em>We've got you.</em></h2></div><div class="faq-items"><details><summary>Can I switch plans later?<span>+</span></summary><p>Yes. Change your plan whenever you need. Your workspace and data stay intact.</p></details><details><summary>How does annual billing work?<span>+</span></summary><p>Annual billing charges once per year at the discounted monthly-equivalent price shown here.</p></details><details><summary>Can I cancel at any time?<span>+</span></summary><p>Yes, cancel before your next renewal. Access remains until the end of your billing period.</p></details><details><summary>Is the free plan really free?<span>+</span></summary><p>Yes. Starter has no recurring charge. Some advanced features are available on paid plans.</p></details></div></section>
+</main><footer><a class="logo" href="#"><span>✦</span> prism.</a><p>Made for your next big thing.</p><small>© 2026 Prism Studio · Demo pricing</small></footer>
+<div class="modal-backdrop" id="modal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" aria-label="Close dialog">×</button><div class="modal-mark">✦</div><h2 id="modalTitle">Plan selected</h2><p id="modalCopy"></p><div class="modal-plan"><span id="modalPlan"></span><strong id="modalPrice"></strong></div><form id="demoForm"><label for="email">Your email</label><input id="email" type="email" placeholder="name@company.com" required autocomplete="email"><button class="primary submit" type="submit">Continue <span>→</span></button><p class="form-note">Demo interaction only. No data is sent or stored.</p></form></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/script.js"></script></body></html>
